@@ -3,8 +3,8 @@ import { useQuery, useMutation, useQueryClient } from "react-query";
 import { useSetRecoilState } from "recoil";
 import { updateLoading } from "../../recoil/score";
 import { expectedRole } from "../../utils/expectedRole";
-import * as url from "../../constants/apiUrl";
-import * as queryKeys from "../../constants/queryKeys";
+import * as url from "../../constants/apiUrl";
+import * as queryKeys from "../../constants/queryKeys";
 
 export const useRankData = ({ options }) => {
   const count = {

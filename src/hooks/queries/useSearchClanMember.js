@@ -1,7 +1,7 @@
 import axios from "axios";
 import { useQuery } from "react-query";
-import * as url from "../../constants/apiUrl";
-import * as queryKeys from "../../constants/queryKeys";
+import * as url from "../../constants/apiUrl";
+import * as queryKeys from "../../constants/queryKeys";
 
 export const useSearchClanMember = ({ options, keyword, filterOption }) => {
   return useQuery(

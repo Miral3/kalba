@@ -2,7 +2,7 @@ import axios from "axios";
 import { useNavigate } from "react-router-dom";
 import { useMutation } from "react-query";
 import useLocalStorage from "../useLocalstorage";
-import * as url from "../../constants/apiUrl";
+import * as url from "../../constants/apiUrl";
 
 export const useLogin = ({ options }) => {
   const navigate = useNavigate();

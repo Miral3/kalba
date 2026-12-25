@@ -1,7 +1,7 @@
 import axios from "axios";
 import { useQuery, useQueries } from "react-query";
-import * as url from "../../constants/apiUrl";
-import * as queryKeys from "../../constants/queryKeys";
+import * as url from "../../constants/apiUrl";
+import * as queryKeys from "../../constants/queryKeys";
 
 export const useProfile = ({ tag }) => {
   return useQueries([
